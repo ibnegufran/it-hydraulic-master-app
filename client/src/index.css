@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@theme{
+  --color-primary: #f8b101;
+  --color-secondary: #111827;
+   --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+  
+}
+html,body{
+  overflow-x: hidden;
+}
