@@ -39,7 +39,7 @@ export default function OrderRow({ item, onChange, onDelete }) {
     >
       {/* LEFT SECTION */}
       <div className="flex flex-col gap-1 text-sm font-lg items-center justify-center">
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-2 justify-start w-full items-center px-2 py-1 rounded">
           <span>{item.label}</span>
           {item.category && (
             <span className="text-gray-500">

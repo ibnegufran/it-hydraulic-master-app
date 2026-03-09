@@ -29,7 +29,7 @@ const [showQuote, setShowQuote] = useState(false);
 
 
   return (
-    <div className="mt-6 space-y-6 max-w-300 mx-auto px-2 md:w-[60vw]">
+    <div className="mt-6 space-y-6 max-w-300 mx-auto px-4 md:w-[60vw]">
 
         {/* FITTING FINDER */}
 <div className="flex justify-between  items-center mb-4 shadow-lg p-4 rounded-md border border-gray-200" onClick={()=>setFittingDrop(!fittingDrop)}>
